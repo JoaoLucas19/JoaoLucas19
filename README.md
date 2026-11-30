@@ -75,7 +75,7 @@ public:
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoLucas19&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" />
 
-<img width="98%" src="https://streak-stats.demolab.com?user=JoaoLucas19&theme=matrix&hide_border=true&background=0D1117" />
+<img width="98%" src="https://streak-stats.demolab.com?user=JoaoLucas19&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakNum=00FF41&currStreakLabel=00FF41&sideNums=C9D1D9&sideLabels=00FF41&dates=8B949E&stroke=30363D" alt="GitHub Streak" />
 
 </div>
 
