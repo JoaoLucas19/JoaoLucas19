@@ -85,7 +85,7 @@ public:
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoLucas19&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" />
+<img width="100%" src="https://raw.githubusercontent.com/JoaoLucas19/JoaoLucas19/output/github-snake.svg" alt="Matrix Snake Animation" />
 
 </div>
 
