@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# `> NULLPOINTE.EXE`
+<img src="./banner.gif" alt="NullPointe.exe Banner" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Software+Developer;Game+Developer;C%2B%2B+%7C+C%23+%7C+Python;Debugging+reality..." alt="Typing SVG" />
 
